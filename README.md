@@ -1,3 +1,5 @@
+<img src="assets/ekko-echo.svg" alt="Sonar pings reveal the words Ekko, Unity, Games, VR and AR" width="100%" />
+
 # Hello, I'm Ekko
 
 Unity developer working on games and VR.
