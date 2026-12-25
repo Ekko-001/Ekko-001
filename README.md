@@ -1,14 +1,27 @@
-<h1 align="left" style="color:#1e90ff;">Hello, I'm Ekko</h1>
+# Hello, I'm Ekko
 
-> <span style="color:#444;">A developer passionate about games and immersive tech.</span>
+Unity developer working on games and VR.
 
-### <span style="color:#1e90ff;">Tech Stack</span>
+I build gameplay and interactive systems in C#. I'm currently exploring game AI, multiplayer networking, and how game engines work under the hood.
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+### Tech Stack
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![Unreal Engine](https://img.shields.io/badge/Unreal-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![VR/AR/XR](https://img.shields.io/badge/VR%2FAR%2FXR-0a84ff?style=for-the-badge&logo=apachespark&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![VR/AR/XR](https://img.shields.io/badge/VR%2FAR%2FXR-0a84ff?style=for-the-badge)
+
+<details>
+<summary>繁體中文</summary>
+
+<br>
+
+你好，我是 Ekko，做遊戲與 VR 的 Unity 開發者。
+
+我用 C# 開發遊戲玩法與互動系統，目前正在鑽研遊戲 AI、多人連線，以及遊戲引擎的底層原理。
+
+</details>
 
 ---
 
