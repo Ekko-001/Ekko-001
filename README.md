@@ -1,4 +1,8 @@
-<img src="assets/ekko-echo.svg" alt="Sonar pings reveal the words Ekko, Unity, Games, VR and AR" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Ekko-001/Ekko-001/blob/main/assets/ekko-echo.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/Ekko-001/Ekko-001/blob/main/assets/ekko-echo-light.svg" />
+  <img alt="Sonar pings reveal the words Ekko, Unity, Games, VR and AR" src="https://github.com/Ekko-001/Ekko-001/blob/main/assets/ekko-echo.svg" width="100%" />
+</picture>
 
 # Hello, I'm Ekko
 
